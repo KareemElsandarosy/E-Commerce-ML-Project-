@@ -1,0 +1,95 @@
+Decision Tree Rules
+============================================================
+
+Tree Statistics:
+  - Depth: 12
+  - Leaves: 32
+  - Nodes: 63
+
+Decision Rules (first 10 levels):
+------------------------------------------------------------
+|--- Product Name <= 39.50
+|   |--- Product Name <= 26.50
+|   |   |--- Product Name <= 24.50
+|   |   |   |--- Product Name <= 2.50
+|   |   |   |   |--- Product Name <= 0.50
+|   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 0.00, 17502.00] class: 4
+|   |   |   |   |--- Product Name >  0.50
+|   |   |   |   |   |--- Product Name <= 1.50
+|   |   |   |   |   |   |--- weights: [0.00, 17473.00, 0.00, 0.00, 0.00] class: 1
+|   |   |   |   |   |--- Product Name >  1.50
+|   |   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 0.00, 17356.00] class: 4
+|   |   |   |--- Product Name >  2.50
+|   |   |   |   |--- Product Name <= 23.50
+|   |   |   |   |   |--- Product Name <= 3.50
+|   |   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 15739.00, 0.00] class: 3
+|   |   |   |   |   |--- Product Name >  3.50
+|   |   |   |   |   |   |--- Product Name <= 9.50
+|   |   |   |   |   |   |   |--- Product Name <= 4.50
+|   |   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 15420.00, 0.00, 0.00] class: 2
+|   |   |   |   |   |   |   |--- Product Name >  4.50
+|   |   |   |   |   |   |   |   |--- Product Name <= 6.50
+|   |   |   |   |   |   |   |   |   |--- weights: [0.00, 34921.00, 0.00, 0.00, 0.00] class: 1
+|   |   |   |   |   |   |   |   |--- Product Name >  6.50
+|   |   |   |   |   |   |   |   |   |--- Product Name <= 8.50
+|   |   |   |   |   |   |   |   |   |   |--- Product Name <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 0.00, 17504.00] class: 4
+|   |   |   |   |   |   |   |   |   |   |--- Product Name >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- weights: [15306.00, 0.00, 0.00, 0.00, 0.00] class: 0
+|   |   |   |   |   |   |   |   |   |--- Product Name >  8.50
+|   |   |   |   |   |   |   |   |   |   |--- weights: [0.00, 17706.00, 0.00, 0.00, 0.00] class: 1
+|   |   |   |   |   |   |--- Product Name >  9.50
+|   |   |   |   |   |   |   |--- Product Name <= 11.50
+|   |   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 31104.00, 0.00] class: 3
+|   |   |   |   |   |   |   |--- Product Name >  11.50
+|   |   |   |   |   |   |   |   |--- Product Name <= 19.50
+|   |   |   |   |   |   |   |   |   |--- Product Name <= 14.50
+|   |   |   |   |   |   |   |   |   |   |--- Product Name <= 12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 15760.00, 0.00, 0.00] class: 2
+|   |   |   |   |   |   |   |   |   |   |--- Product Name >  12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- Product Name >  14.50
+|   |   |   |   |   |   |   |   |   |   |--- Product Name <= 16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 30805.00, 0.00] class: 3
+|   |   |   |   |   |   |   |   |   |   |--- Product Name >  16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- Product Name >  19.50
+|   |   |   |   |   |   |   |   |   |--- Product Name <= 22.50
+|   |   |   |   |   |   |   |   |   |   |--- Product Name <= 20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- weights: [0.00, 17427.00, 0.00, 0.00, 0.00] class: 1
+|   |   |   |   |   |   |   |   |   |   |--- Product Name >  20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- Product Name >  22.50
+|   |   |   |   |   |   |   |   |   |   |--- weights: [0.00, 17589.00, 0.00, 0.00, 0.00] class: 1
+|   |   |   |   |--- Product Name >  23.50
+|   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 0.00, 17452.00] class: 4
+|   |   |--- Product Name >  24.50
+|   |   |   |--- weights: [0.00, 0.00, 0.00, 31088.00, 0.00] class: 3
+|   |--- Product Name >  26.50
+|   |   |--- Product Name <= 29.50
+|   |   |   |--- weights: [46495.00, 0.00, 0.00, 0.00, 0.00] class: 0
+|   |   |--- Product Name >  29.50
+|   |   |   |--- Product Name <= 38.50
+|   |   |   |   |--- Product Name <= 33.50
+|   |   |   |   |   |--- Product Name <= 30.50
+|   |   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 15796.00, 0.00] class: 3
+|   |   |   |   |   |--- Product Name >  30.50
+|   |   |   |   |   |   |--- Product Name <= 32.50
+|   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 31110.00, 0.00, 0.00] class: 2
+|   |   |   |   |   |   |--- Product Name >  32.50
+|   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 0.00, 15530.00, 0.00] class: 3
+|   |   |   |   |--- Product Name >  33.50
+|   |   |   |   |   |--- Product Name <= 37.50
+|   |   |   |   |   |   |--- Product Name <= 35.50
+|   |   |   |   |   |   |   |--- Product Name <= 34.50
+|   |   |   |   |   |   |   |   |--- weights: [15598.00, 0.00, 0.00, 0.00, 0.00] class: 0
+|   |   |   |   |   |   |   |--- Product Name >  34.50
+|   |   |   |   |   |   |   |   |--- weights: [0.00, 0.00, 15628.00, 0.00, 0.00] class: 2
+|   |   |   |   |   |   |--- Product Name >  35.50
+|   |   |   |   |   |   |   |--- weights: [31363.00, 0.00, 0.00, 0.00, 0.00] class: 0
+|   |   |   |   |   |--- Product Name >  37.50
+|   |   |   |   |   |   |--- weights: [0.00, 0.00, 15685.00, 0.00, 0.00] class: 2
+|   |   |   |--- Product Name >  38.50
+|   |   |   |   |--- weights: [0.00, 17693.00, 0.00, 0.00, 0.00] class: 1
+|--- Product Name >  39.50
+|   |--- weights: [0.00, 0.00, 0.00, 0.00, 52625.00] class: 4
